@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv_new/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Streamlit 本地凭证
+.streamlit/credentials.toml
+
+# 运行时生成的数据（知识库/向量库/数据库保留初始快照，运行后变化不提交）
+data/db/*.db-wal
+data/db/*.db-shm
+data/chroma_db/**/*.bin.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
